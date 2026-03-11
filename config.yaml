@@ -1,0 +1,53 @@
+anthropic:
+  api_key: "${ANTHROPIC_API_KEY}"
+  model: "claude-sonnet-4-20250514"
+
+openai:
+  api_key: "${OPENAI_API_KEY}"
+  dalle_model: "dall-e-3"
+  image_size: "1792x1024"
+  quality: "standard"
+
+kie_ai:
+  api_key: "${KIE_AI_API_KEY}"
+  model: "nano-banana-2"
+  aspect_ratio: "16:9"
+  resolution: "2K"
+
+elevenlabs:
+  api_key: "${ELEVENLABS_API_KEY}"
+  default_voice_id: "EXAVITQu4vr4xnSDxMaL"  # "Sarah" - soft educational voice
+  model_id: "eleven_multilingual_v2"
+  voice_settings:
+    stability: 0.5
+    similarity_boost: 0.75
+    style: 0.0
+
+grade_presets:
+  elementary:
+    vocabulary_level: "simple"
+    sentence_complexity: "short, clear sentences"
+    max_segment_duration_sec: 90
+    tone: "warm, encouraging, curious"
+  middle:
+    vocabulary_level: "intermediate"
+    sentence_complexity: "moderate complexity"
+    max_segment_duration_sec: 120
+    tone: "engaging, slightly more formal"
+  high:
+    vocabulary_level: "advanced"
+    sentence_complexity: "varied structure"
+    max_segment_duration_sec: 150
+    tone: "informative, conversational"
+  college:
+    vocabulary_level: "technical"
+    sentence_complexity: "academic but accessible"
+    max_segment_duration_sec: 180
+    tone: "professional, thorough"
+
+visual_style:
+  whiteboard:
+    background: "#FAFAFA"
+    line_color: "#2C3E50"
+    accent_colors: ["#E74C3C", "#3498DB", "#27AE60"]
+    stroke_width: 3

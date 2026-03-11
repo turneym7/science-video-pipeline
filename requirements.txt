@@ -1,0 +1,8 @@
+anthropic
+elevenlabs
+pydantic
+pyyaml
+rich
+svgwrite
+mutagen
+Pillow
